@@ -1,4 +1,4 @@
-# https://freenode.openrunner.net/uploads/20261130-clash.yaml
+# https://freenode.openrunner.net/uploads/20261201-clash.yaml
 allow-lan: true
 bind-address: '*'
 dns:
@@ -52,7 +52,7 @@ mode: Rule
 port: 7890
 proxies:
 - cipher: aes-256-cfb
-  name: '[et/uploads/20261130-]'
+  name: '[et/uploads/20261201-]'
   password: password
   port: 443
   server: 127.0.0.1
@@ -198,26 +198,6 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
   name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   network: ws
   port: 443
@@ -258,14 +238,25 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  password: 2902c46c8493
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  network: ws
   port: 443
-  server: rtifgjdr.df6h451rh.xin
+  reality-opts:
+    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
+    short-id: b29516da
+  server: 172.104.186.185
+  servername: itunes.apple.com
   skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
+  tfo: false
+  tls: true
+  type: vless
   udp: true
+  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
 - client-fingerprint: chrome
   name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   network: ws
@@ -281,26 +272,6 @@ proxies:
   type: vless
   udp: true
   uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
-  server: 172.104.186.185
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -329,40 +300,82 @@ proxies:
 - client-fingerprint: chrome
   name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   network: ws
-  port: 1891
-  server: 216.236.51.44
-  servername: senflarelink-node-71i.pages.dev
+  port: 8443
+  server: 43.255.156.18
+  servername: senflarelink-node-8f0f7s.pages.dev
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-71i.pages.dev
+      Host: senflarelink-node-8f0f7s.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: TG
+  network: ws
+  port: 443
+  server: 39.109.56.83
+  servername: senflarelink-node-tzwzqq.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-tzwzqq.pages.dev
     path: /
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   network: tcp
-  port: 28418
+  port: 443
   reality-opts:
-    public-key: mfxE6lW_fuPZKWtrySdTx9HOh0vtX3-7aMiYDCh2YCA
-    short-id: ddd21e20
-  server: 38.207.172.59
-  servername: op.gg
+    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
+    short-id: ffd2b2c83602c884
+  server: 107.149.82.48
+  servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: e6552569-97ce-430c-a324-53ad1c546e05
+  uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
+- client-fingerprint: chrome
+  name: "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  server: 137.175.6.15
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 proxy-groups:
 - name: "\U0001F680 \u8282\u70B9\u9009\u62E9"
   proxies:
-  - '[et/uploads/20261130-]'
+  - '[et/uploads/20261201-]'
   - "\u267B\uFE0F \u81EA\u52A8\u9009\u62E9"
   - DIRECT
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u5229"
@@ -375,15 +388,16 @@ proxy-groups:
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u52292"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C1"
-  - "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  - TG
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
   type: select
 - interval: 300
   name: "\u267B\uFE0F \u81EA\u52A8\u9009\u62E9"
@@ -398,15 +412,16 @@ proxy-groups:
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u52292"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C1"
-  - "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  - TG
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -425,15 +440,16 @@ proxy-groups:
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u52292"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C1"
-  - "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  - TG
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
   type: select
 - name: "\U0001F4F2 \u7535\u62A5\u4FE1\u606F"
   proxies:
@@ -449,15 +465,16 @@ proxy-groups:
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u52292"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C1"
-  - "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  - TG
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
   type: select
 - name: "\u24C2\uFE0F \u5FAE\u8F6F\u670D\u52A1"
   proxies:
@@ -473,15 +490,16 @@ proxy-groups:
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u52292"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C1"
-  - "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  - TG
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
   type: select
 - name: "\U0001F34E \u82F9\u679C\u670D\u52A1"
   proxies:
@@ -497,15 +515,16 @@ proxy-groups:
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u52292"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C1"
-  - "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  - TG
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
   type: select
 - name: "\U0001F4E2 \u8C37\u6B4CFCM"
   proxies:
@@ -522,15 +541,16 @@ proxy-groups:
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u52292"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C1"
-  - "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  - TG
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
   type: select
 - name: "\U0001F3AF \u5168\u7403\u76F4\u8FDE"
   proxies:
@@ -563,15 +583,16 @@ proxy-groups:
   - "\U0001F1EE\U0001F1F9 \u610F\u5927\u52292"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C1"
-  - "\U0001F1EF\U0001F1F5 \u65E5\u672C4"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
-  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  - TG
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
+  - "\U0001F1F9\U0001F1FC \u53F0\u6E7E"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD3"
   type: select
 rules:
 - "DOMAIN-SUFFIX,acl4.ssr,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
@@ -971,7 +992,6 @@ rules:
 - "DOMAIN-SUFFIX,switchadhub.com,\U0001F6D1 \u5168\u7403\u62E6\u622A"
 - "DOMAIN-SUFFIX,sycbbs.com,\U0001F6D1 \u5168\u7403\u62E6\u622A"
 - "DOMAIN-SUFFIX,synacast.com,\U0001F6D1 \u5168\u7403\u62E6\u622A"
-- "DOMAIN-SUFFIX,sysdig.com,\U0001F6D1 \u5168\u7403\u62E6\u622A"
 - "DOMAIN-SUFFIX,talkingdata.com,\U0001F6D1 \u5168\u7403\u62E6\u622A"
 - "DOMAIN-SUFFIX,talkingdata.net,\U0001F6D1 \u5168\u7403\u62E6\u622A"
 - "DOMAIN-SUFFIX,tansuotv.com,\U0001F6D1 \u5168\u7403\u62E6\u622A"
@@ -2329,6 +2349,7 @@ rules:
 - "DOMAIN,dl.steam.clngaa.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,dl.steam.ksyna.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,dota2.wmsj.cn,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN,gstore.val.manlaxy.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,st.dl.bscstorage.net,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,st.dl.eccdnx.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,st.dl.pinyuncloud.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
@@ -2711,6 +2732,7 @@ rules:
 - "DOMAIN-SUFFIX,qobuz.com,\U0001F30D \u56FD\u5916\u5A92\u4F53"
 - "DOMAIN-SUFFIX,p-cdn.us,\U0001F30D \u56FD\u5916\u5A92\u4F53"
 - "DOMAIN-SUFFIX,sndcdn.com,\U0001F30D \u56FD\u5916\u5A92\u4F53"
+- "DOMAIN-SUFFIX,soundcloud.cloud,\U0001F30D \u56FD\u5916\u5A92\u4F53"
 - "DOMAIN-SUFFIX,soundcloud.com,\U0001F30D \u56FD\u5916\u5A92\u4F53"
 - "DOMAIN-KEYWORD,-spotify-,\U0001F30D \u56FD\u5916\u5A92\u4F53"
 - "DOMAIN-KEYWORD,spotify.com,\U0001F30D \u56FD\u5916\u5A92\u4F53"
@@ -3205,7 +3227,6 @@ rules:
 - "DOMAIN-SUFFIX,steamcommunity.com,\U0001F680 \u8282\u70B9\u9009\u62E9"
 - "DOMAIN-SUFFIX,steamgames.com,\U0001F680 \u8282\u70B9\u9009\u62E9"
 - "DOMAIN-SUFFIX,steampowered.com,\U0001F680 \u8282\u70B9\u9009\u62E9"
-- "DOMAIN-SUFFIX,steamserver.net,\U0001F680 \u8282\u70B9\u9009\u62E9"
 - "DOMAIN-SUFFIX,steamstatic.com,\U0001F680 \u8282\u70B9\u9009\u62E9"
 - "DOMAIN-SUFFIX,steamstat.us,\U0001F680 \u8282\u70B9\u9009\u62E9"
 - "DOMAIN,steambroadcast.akamaized.net,\U0001F680 \u8282\u70B9\u9009\u62E9"
@@ -3591,6 +3612,7 @@ rules:
 - "DOMAIN,wmsjsteam.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,dl.steam.clngaa.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,dl.steam.ksyna.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN,gstore.val.manlaxy.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,st.dl.bscstorage.net,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,st.dl.eccdnx.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,st.dl.pinyuncloud.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
@@ -3599,6 +3621,7 @@ rules:
 - "DOMAIN,steampowered.com.8686c.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN,steamstatic.com.8686c.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN-SUFFIX,foxmail.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN-SUFFIX,gcloudsvcs.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN-SUFFIX,gtimg.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN-SUFFIX,idqqimg.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN-SUFFIX,igamecj.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
@@ -3909,6 +3932,12 @@ rules:
 - "DOMAIN-SUFFIX,zhuihd.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN-SUFFIX,cmbchina.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "DOMAIN-SUFFIX,95516.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN,cn.download.nvidia.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN-SUFFIX,made-in-china.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN-SUFFIX,micstatic.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN-SUFFIX,focuschina.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN-SUFFIX,vemic.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
+- "DOMAIN-SUFFIX,trademessenger.com,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
 - "IP-CIDR,8.128.0.0/10,\U0001F3AF \u5168\u7403\u76F4\u8FDE,no-resolve"
 - "IP-CIDR,8.209.32.0/22,\U0001F3AF \u5168\u7403\u76F4\u8FDE,no-resolve"
 - "IP-CIDR,8.209.40.0/21,\U0001F3AF \u5168\u7403\u76F4\u8FDE,no-resolve"
