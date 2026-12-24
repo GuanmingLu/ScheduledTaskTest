@@ -1,4 +1,4 @@
-# https://freenode.openrunner.net/uploads/20261223-clash.yaml
+# https://freenode.openrunner.net/uploads/20261224-clash.yaml
 allow-lan: true
 bind-address: '*'
 dns:
@@ -52,7 +52,7 @@ mode: Rule
 port: 7890
 proxies:
 - cipher: aes-256-cfb
-  name: '[et/uploads/20261223-]'
+  name: '[et/uploads/20261224-]'
   password: password
   port: 443
   server: 127.0.0.1
@@ -252,15 +252,6 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
-  password: 2902c46c8493
-  port: 443
-  server: 56481.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
   name: "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   network: ws
   port: 443
@@ -300,36 +291,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- alterId: 0
-  cipher: auto
-  name: "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  port: 11371
-  server: 178.93.212.96
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  port: 1270
-  server: 178.93.212.143
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  port: 27120
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
 - client-fingerprint: chrome
   name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   password: 2902c46c8493
@@ -347,100 +308,92 @@ proxies:
   reality-opts:
     public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
     short-id: c6b71ca78e0b8edf
-  server: 191.223.39.121
+  server: 191.223.39.246
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 160f4020-4f32-4f6f-9d69-f45cd0089d49
-- alterId: 0
-  cipher: auto
-  name: "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  port: 11371
-  server: 155.117.141.6
-  servername: xmfhlpy.com
+  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
+- name: "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
+  password: dd2f6b2f-2813-4670-8019-dc557bec628e
+  port: 36778
+  server: 177.2.20.83
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.144
-  type: ss
-  udp: true
-- name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
+  sni: www.lamer.com
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  port: 1270
-  server: 158.173.142.208
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  port: 1270
-  server: 151.247.107.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.209
-  type: ss
-  udp: true
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  name: "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
   network: tcp
-  port: 52014
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.114.43
-  servername: cloudflare.com
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  server: 107.149.188.175
+  servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  server: 107.149.126.16
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 239ae7ba-9151-49c4-adc8-db3176cf54c6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
+    short-id: 8bf0455972fa9141
+  server: 104.233.251.175
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: f5c27034-2bb1-4ed4-852f-807376286b78
 - alterId: 0
   cipher: auto
   name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
   port: 1270
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.122.186.45
+  type: ss
+  udp: true
 proxy-groups:
 - name: "\U0001F680 \u8282\u70B9\u9009\u62E9"
   proxies:
-  - '[et/uploads/20261223-]'
+  - '[et/uploads/20261224-]'
   - "\u267B\uFE0F \u81EA\u52A8\u9009\u62E9"
   - DIRECT
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C3"
@@ -455,22 +408,16 @@ proxy-groups:
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C2"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F2"
-  - "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
   type: select
 - interval: 300
   name: "\u267B\uFE0F \u81EA\u52A8\u9009\u62E9"
@@ -487,22 +434,16 @@ proxy-groups:
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C2"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F2"
-  - "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -523,22 +464,16 @@ proxy-groups:
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C2"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F2"
-  - "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
   type: select
 - name: "\U0001F4F2 \u7535\u62A5\u4FE1\u606F"
   proxies:
@@ -556,22 +491,16 @@ proxy-groups:
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C2"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F2"
-  - "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
   type: select
 - name: "\u24C2\uFE0F \u5FAE\u8F6F\u670D\u52A1"
   proxies:
@@ -589,22 +518,16 @@ proxy-groups:
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C2"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F2"
-  - "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
   type: select
 - name: "\U0001F34E \u82F9\u679C\u670D\u52A1"
   proxies:
@@ -622,22 +545,16 @@ proxy-groups:
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C2"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F2"
-  - "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
   type: select
 - name: "\U0001F4E2 \u8C37\u6B4CFCM"
   proxies:
@@ -656,22 +573,16 @@ proxy-groups:
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C2"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F2"
-  - "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
   type: select
 - name: "\U0001F3AF \u5168\u7403\u76F4\u8FDE"
   proxies:
@@ -706,22 +617,16 @@ proxy-groups:
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD2"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C2"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C5"
   - "\U0001F1EF\U0001F1F5 \u65E5\u672C"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59272"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u59273"
-  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F1"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F3"
   - "\U0001F1ED\U0001F1F0 \u9999\u6E2F2"
-  - "\U0001F1EE\U0001F1F3 \u5370\u5EA6"
-  - "\U0001F1E8\U0001F1E6 \u52A0\u62FF\u5927"
-  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1ED\U0001F1F0 \u9999\u6E2F"
   - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u5761"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57612"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57613"
-  - "\U0001F1F8\U0001F1EC \u65B0\u52A0\u57614"
+  - "\U0001F1F0\U0001F1F7 \u97E9\u56FD"
+  - "\U0001F1F2\U0001F1FE \u9A6C\u6765\u897F\u4E9A"
   - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD4"
+  - "\U0001F1FA\U0001F1F8 \u7F8E\u56FD5"
   type: select
 rules:
 - "DOMAIN-SUFFIX,acl4.ssr,\U0001F3AF \u5168\u7403\u76F4\u8FDE"
